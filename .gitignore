@@ -1,0 +1,46 @@
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Editor directories
+.vscode/
+.idea/
+
+# Database files
+database/*.sqlite3
+database/*.db
+
+# Logs and temporary files
+*.log
+flask.log
+txt.txt
+
+# Model artifacts and large binaries
+ats_resume_matcher/model.safetensors
+ats_resume_matcher/*.safetensors
+ats_resume_matcher/__pycache__/
+
+# Uploaded resumes (sensitive and large)
+static/resumes/
+static/temp_resumes/
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Environment files
+.env
+*.env
